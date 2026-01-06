@@ -1,0 +1,8 @@
+.vscode
+venv
+
+client_secret.json
+token.json
+token_dev.json
+client_secret_dev.json
+extracted_emails.txt
